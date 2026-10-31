@@ -941,6 +941,7 @@ typedef JMETHOD(boolean, jpeg_marker_parser_method, (j_decompress_ptr cinfo));
 #define jpeg_resync_to_restart	jResyncRestart
 #else
 #define jpeg_CreateCompress2	port_jpeg_CreateCompress2
+#define jpeg_std_message_table port_jpeg_std_message_table
 #define jpeg_CreateDecompress	port_jpeg_CreateDecompress
 #define jpeg_destroy_compress	port_jpeg_destroy_compress
 #define jpeg_destroy_decompress	port_jpeg_destroy_decompress

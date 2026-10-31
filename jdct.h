@@ -12,6 +12,80 @@
  * machine-dependent tuning (e.g., assembly coding).
  */
 
+/* Keep bundled JPEG internals separate from installed libjpeg. */
+#ifndef NEED_SHORT_EXTERNAL_NAMES
+#define jpeg_fdct_10x10 port_jpeg_fdct_10x10
+#define jpeg_fdct_10x5 port_jpeg_fdct_10x5
+#define jpeg_fdct_11x11 port_jpeg_fdct_11x11
+#define jpeg_fdct_12x12 port_jpeg_fdct_12x12
+#define jpeg_fdct_12x6 port_jpeg_fdct_12x6
+#define jpeg_fdct_13x13 port_jpeg_fdct_13x13
+#define jpeg_fdct_14x14 port_jpeg_fdct_14x14
+#define jpeg_fdct_14x7 port_jpeg_fdct_14x7
+#define jpeg_fdct_15x15 port_jpeg_fdct_15x15
+#define jpeg_fdct_16x16 port_jpeg_fdct_16x16
+#define jpeg_fdct_16x8 port_jpeg_fdct_16x8
+#define jpeg_fdct_1x1 port_jpeg_fdct_1x1
+#define jpeg_fdct_1x2 port_jpeg_fdct_1x2
+#define jpeg_fdct_2x1 port_jpeg_fdct_2x1
+#define jpeg_fdct_2x2 port_jpeg_fdct_2x2
+#define jpeg_fdct_2x4 port_jpeg_fdct_2x4
+#define jpeg_fdct_3x3 port_jpeg_fdct_3x3
+#define jpeg_fdct_3x6 port_jpeg_fdct_3x6
+#define jpeg_fdct_4x2 port_jpeg_fdct_4x2
+#define jpeg_fdct_4x4 port_jpeg_fdct_4x4
+#define jpeg_fdct_4x8 port_jpeg_fdct_4x8
+#define jpeg_fdct_5x10 port_jpeg_fdct_5x10
+#define jpeg_fdct_5x5 port_jpeg_fdct_5x5
+#define jpeg_fdct_6x12 port_jpeg_fdct_6x12
+#define jpeg_fdct_6x3 port_jpeg_fdct_6x3
+#define jpeg_fdct_6x6 port_jpeg_fdct_6x6
+#define jpeg_fdct_7x14 port_jpeg_fdct_7x14
+#define jpeg_fdct_7x7 port_jpeg_fdct_7x7
+#define jpeg_fdct_8x16 port_jpeg_fdct_8x16
+#define jpeg_fdct_8x4 port_jpeg_fdct_8x4
+#define jpeg_fdct_9x9 port_jpeg_fdct_9x9
+#define jpeg_fdct_float port_jpeg_fdct_float
+#define jpeg_fdct_ifast port_jpeg_fdct_ifast
+#define jpeg_fdct_islow port_jpeg_fdct_islow
+#define jpeg_idct_10x10 port_jpeg_idct_10x10
+#define jpeg_idct_10x5 port_jpeg_idct_10x5
+#define jpeg_idct_11x11 port_jpeg_idct_11x11
+#define jpeg_idct_12x12 port_jpeg_idct_12x12
+#define jpeg_idct_12x6 port_jpeg_idct_12x6
+#define jpeg_idct_13x13 port_jpeg_idct_13x13
+#define jpeg_idct_14x14 port_jpeg_idct_14x14
+#define jpeg_idct_14x7 port_jpeg_idct_14x7
+#define jpeg_idct_15x15 port_jpeg_idct_15x15
+#define jpeg_idct_16x16 port_jpeg_idct_16x16
+#define jpeg_idct_16x8 port_jpeg_idct_16x8
+#define jpeg_idct_1x1 port_jpeg_idct_1x1
+#define jpeg_idct_1x2 port_jpeg_idct_1x2
+#define jpeg_idct_2x1 port_jpeg_idct_2x1
+#define jpeg_idct_2x2 port_jpeg_idct_2x2
+#define jpeg_idct_2x4 port_jpeg_idct_2x4
+#define jpeg_idct_3x3 port_jpeg_idct_3x3
+#define jpeg_idct_3x6 port_jpeg_idct_3x6
+#define jpeg_idct_4x2 port_jpeg_idct_4x2
+#define jpeg_idct_4x4 port_jpeg_idct_4x4
+#define jpeg_idct_4x8 port_jpeg_idct_4x8
+#define jpeg_idct_5x10 port_jpeg_idct_5x10
+#define jpeg_idct_5x5 port_jpeg_idct_5x5
+#define jpeg_idct_6x12 port_jpeg_idct_6x12
+#define jpeg_idct_6x3 port_jpeg_idct_6x3
+#define jpeg_idct_6x6 port_jpeg_idct_6x6
+#define jpeg_idct_7x14 port_jpeg_idct_7x14
+#define jpeg_idct_7x7 port_jpeg_idct_7x7
+#define jpeg_idct_8x16 port_jpeg_idct_8x16
+#define jpeg_idct_8x4 port_jpeg_idct_8x4
+#define jpeg_idct_9x9 port_jpeg_idct_9x9
+#define jpeg_idct_float port_jpeg_idct_float
+#define jpeg_idct_ifast port_jpeg_idct_ifast
+#define jpeg_idct_islow port_jpeg_idct_islow
+#endif
+
+
+
 
 /*
  * A forward DCT routine is given a pointer to an input sample array and

@@ -18,6 +18,20 @@
  * and USE_MAC_MEMMGR.
  */
 
+/* Keep bundled JPEG internals separate from installed libjpeg. */
+#ifndef NEED_SHORT_EXTERNAL_NAMES
+#define jpeg_free_large port_jpeg_free_large
+#define jpeg_free_small port_jpeg_free_small
+#define jpeg_get_large port_jpeg_get_large
+#define jpeg_get_small port_jpeg_get_small
+#define jpeg_mem_available port_jpeg_mem_available
+#define jpeg_mem_init port_jpeg_mem_init
+#define jpeg_mem_term port_jpeg_mem_term
+#define jpeg_open_backing_store port_jpeg_open_backing_store
+#endif
+
+
+
 
 /* Short forms of external names for systems with brain-damaged linkers. */
 
