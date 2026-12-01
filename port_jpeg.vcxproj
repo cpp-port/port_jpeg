@@ -502,14 +502,6 @@
       </ImageHasSafeExceptionHandlers>
       <SubSystem>Windows</SubSystem>
     </Link>
-    <CustomBuildStep>
-      <Command>copy $(TargetPath) $(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)
-echo Copying from '$(TargetPath)' to '$(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)'</Command>
-    </CustomBuildStep>
-    <CustomBuildStep>
-      <Outputs>$(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)</Outputs>
-      <Inputs>$(TargetPath)</Inputs>
-    </CustomBuildStep>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugAsan|x64'">
     <Midl>
@@ -537,14 +529,6 @@ echo Copying from '$(TargetPath)' to '$(BaseDir)cmake-build-debug\output\$(Targe
       <ImageHasSafeExceptionHandlers>
       </ImageHasSafeExceptionHandlers>
     </Link>
-    <CustomBuildStep>
-      <Command>copy $(TargetPath) $(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)
-echo Copying from '$(TargetPath)' to '$(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)'</Command>
-    </CustomBuildStep>
-    <CustomBuildStep>
-      <Outputs>$(BaseDir)cmake-build-debug\output\$(TargetName)$(TargetExt)</Outputs>
-      <Inputs>$(TargetPath)</Inputs>
-    </CustomBuildStep>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
     <Midl />
@@ -942,4 +926,5 @@ echo Copying from '$(TargetPath)' to '$(BaseDir)cmake-build-debug\output\$(Targe
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
+  <Import Project="$(MSBuildThisFileDirectory)..\..\..\operating_system\operating_system-windows\PortStorage.targets" />
 </Project>
